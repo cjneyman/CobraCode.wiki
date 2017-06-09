@@ -1,15 +1,15 @@
 # CobraBall Wiki
 
-## [Design History](https://github.com/cjneyman/CobraCode/wiki/Design-History)
+## Sections:
 
-## [Vision Statement](https://github.com/cjneyman/CobraCode/wiki/Vision-Statement)
+### [Design History](https://github.com/cjneyman/CobraCode/wiki/Design-History)
 
-## [Gameplay](https://github.com/cjneyman/CobraCode/wiki/Gameplay)
+### [Vision Statement](https://github.com/cjneyman/CobraCode/wiki/Vision-Statement)
 
-## [Audience/Platform/Marketing](https://github.com/cjneyman/CobraCode/wiki/Audience-Platform-Marketing)
+### [Gameplay](https://github.com/cjneyman/CobraCode/wiki/Gameplay)
 
-## [Characters, Story, Game World](https://github.com/cjneyman/CobraCode/wiki/Characters,-Story,-Game-World)
+### [Audience/Platform/Marketing](https://github.com/cjneyman/CobraCode/wiki/Audience-Platform-Marketing)
 
-## [Media List](https://github.com/cjneyman/CobraCode/wiki/Media-List)
+### [Characters, Story, Game World](https://github.com/cjneyman/CobraCode/wiki/Characters,-Story,-Game-World)
 
-
+### [Media List](https://github.com/cjneyman/CobraCode/wiki/Media-List)
