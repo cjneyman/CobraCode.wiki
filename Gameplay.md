@@ -1,0 +1,3 @@
+## Gameplay
+
+CobraBall requires at least 2 players for the optimal playing experience. In the game, players are spawned onto a platform with a full clip of ammo (5 dodgeballs). The goal of the game is to knock players on the opposing team from their platform without being knocked off of your own platform. In addition to shooting dodgeballs, players can navigate the arena using their jetpack (which is powered by regenerating fuel). 
