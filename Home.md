@@ -1,15 +1,15 @@
-Welcome to the CobraCode wiki!
+# CobraCode Wiki
 
-# Design History
+## Design History
 
-# Vision Statement
+## Vision Statement
 
-# Gameplay Section
+## Gameplay Section
 
-# Audience/Platform/Marketing
+## Audience/Platform/Marketing
 
-# Characters, Story, Game World
+## Characters, Story, Game World
 
-# Media List
+## Media List
 
 
