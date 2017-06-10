@@ -1,4 +1,5 @@
-# CobraBall Wiki
+# CobraBall Design Document
+## A Wiki
 
 by Chauncey Neyman, Kyle Tanemura, Theodore Davis, Jerrick Fong, Zachary Berson and Dylan Sun
 
