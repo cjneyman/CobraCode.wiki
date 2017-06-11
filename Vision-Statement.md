@@ -1,15 +1,17 @@
-## Vision Statement
+# Vision Statement
 
 ### Logline
 CobraBall is a multiplayer dodgeball-like game with a few fun twists. 
 
 ### Uniqueness
-CobraBall is unique because it combines first person shooter elements with the familiar mechanics of everybody's favorite gym class game - dodgeball. 
+CobraBall is unique because it combines first person shooter elements with the familiar mechanics of everybody's favorite gym class game - dodgeball. There is no game on the market that uses classic red dodgeballs in a FPS context. The added objective of knocking opponents off of a platform isn't novel on its own, but its execution in CobraBall with dodgeballs providing knockback appears to be the first of its kind. 
 
 ### Mechanics
-The mechanics of CobraBall are largely rooted in default Unreal 4 system behaviors. For example, we rely on Unreal's given physics. 
+The core play mechanic of CobraBall is to stay on the platform they're spawned onto. A player can win the game without firing a single dodgeball if they can manage to stay on the platform while their opponents fall off. The secondary mechanic of CobraBall is the projectile firing, as this is the mechanism by which they can force their opponents off of their own platforms. 
 
 ### Setting
-In CobraBall, your character has been thrust into an arena by a malevolent God. 
+In CobraBall, your character has been thrust into an arena consisting of floating platforms. 
+(Maybe insert creative backstory here?)
 
 ### Look and feel
+The default character textures of the players opponents give the game a futuristic impression, as if they were in the world of iRobot. The projectile texture (that of a red dodgeball) is reminiscent of the rubber dodgeballs used in gym classes since the 1960's. 
