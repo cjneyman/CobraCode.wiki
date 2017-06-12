@@ -7,6 +7,7 @@
 * Jet fuel
 * Fuel bar
 * Main Menu
+* First player HUD
 
 ## Environments
 * Arena
