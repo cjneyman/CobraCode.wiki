@@ -20,4 +20,10 @@
 
 ## Music & Sound Effects
 * Dodgeball Shooting Sound
-* Future work: dodgeball rubber smacking on flesh sound (on contact)
+* Future work: 
+    * dodgeball rubber smacking on flesh sound (on contact)
+    * Jetpack Sound Effect
+    * Death Sound Effect
+    * Winning sound Effect
+     
+
