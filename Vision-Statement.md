@@ -10,7 +10,7 @@ CobraBall is unique because it combines first person shooter elements with the f
 The core play mechanic of CobraBall is to stay on the platform they're spawned onto. A player can win the game without firing a single dodgeball if they can manage to stay on the platform while their opponents fall off. The secondary mechanic of CobraBall is the projectile firing, as this is the mechanism by which they can force their opponents off of their own platforms. 
 
 ### Setting
-In CobraBall, you play a humanoid robot built by Globo-gym to avenge their loss to the Average Joe's. 
+In CobraBall, you play a humanoid robot built by Globo-gym to avenge their loss to the Average Joe's. Dumped into a testing Arena, you must fight for your robotic life. Win and you'll be deemed worthy of the next team Cobra. Lose, and you'll be turned into scrap metal. 
 
 ### Look and feel
 The default character textures of the players opponents give the game a futuristic impression, as if they were in the world of iRobot. The projectile texture (that of a red dodgeball) is reminiscent of the rubber dodgeballs used in gym classes since the 1960's. 
