@@ -36,3 +36,22 @@
    * Created basic demo
    * Players spawn on opposite platforms, spawn indefinitely
    * Ammo accumulates up to 3 shots, every 2.5 sec at 60fps tickrate
+
+
+PRE-ALPHA(design ideas) -> ALPHA (basic implementation) transition
+
+### 0.40
+    *scraped "shield"
+    *scraped "trampoline"
+### 0.30
+   *catching balls with a "shield"
+
+### 0.20
+   *Trampoline square level
+   *floating obstacles to avoid
+   
+### 0.10
+   *Basic Game Idea
+   *Dodgeball mechanics
+   
+
