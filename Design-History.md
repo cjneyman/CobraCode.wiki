@@ -38,11 +38,11 @@
    * Ammo accumulates up to 3 shots, every 2.5 sec at 60fps tickrate
 
 
-#####PRE-ALPHA(design ideas) -> ALPHA (basic implementation) transition
+##PRE-ALPHA(design ideas) -> ALPHA (basic implementation) transition
 
 ### 0.40
-    *scraped "shield"
-    *scraped "trampoline"
+   *scraped "shield"
+   *scraped "trampoline"
 ### 0.30
    *catching balls with a "shield"
 
