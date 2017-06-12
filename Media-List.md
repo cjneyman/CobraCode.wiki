@@ -5,6 +5,7 @@
 ## Environments
 * Arena
 * Barrier in between platforms
+* Future work: different maps
 
 ## Characters
 * First Person Character
