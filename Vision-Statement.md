@@ -1,5 +1,5 @@
 # Vision Statement
-Our team set out to develop a dodgeball type game in which players would attempt to knock each other off of a platform by shooting dodgeballs at each other. As of the publication of this wiki, we have successfully developed such a game with additional features we hadn't anticipated ahead of time. 
+Our team set out to develop a dodgeball type game in which players would attempt to knock each other off of a platform by shooting dodgeballs at each other. As of the publication of this wiki, we have successfully developed such a game with additional features we believe enhance the player experience. 
 
 ## Logline
 CobraBall is a multiplayer dodgeball-like game with a few fun twists. 
