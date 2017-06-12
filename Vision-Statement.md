@@ -1,8 +1,10 @@
 # Vision Statement
+Our team set out to develop a dodgeball type game in which players would attempt to knock each other off of a platform by shooting dodgeballs at each other. As of the publication of this wiki, we have successfully developed such a game with additional features we hadn't anticipated ahead of time. 
 
-### Logline
+## Logline
 CobraBall is a multiplayer dodgeball-like game with a few fun twists. 
 
+## Gameplay Synopsis
 ### Uniqueness
 CobraBall is unique because it combines first person shooter elements with the familiar mechanics of everybody's favorite gym class game - dodgeball. There is no game on the market that uses classic red dodgeballs in a FPS context. The added objective of knocking opponents off of a platform isn't novel on its own, but its execution in CobraBall with dodgeballs providing knockback appears to be the first of its kind. 
 
