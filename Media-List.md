@@ -1,6 +1,12 @@
 # Media List
 
 ## Interface Assets
+* Ammo
+* Ammo counter
+* "Win" and "Lose" messages
+* Jet fuel
+* Fuel bar
+* Main Menu
 
 ## Environments
 * Arena
