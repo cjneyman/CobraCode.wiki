@@ -1,7 +1,7 @@
 # Design History
 
 ## Version Tracker
-### Alpha/Beta
+### ALPHA/BETA
 #### 1.06
    * Improved jetpack to use launch character instead of jump call
    * Adjusted fuel consumption and regen rate
